@@ -1,10 +1,10 @@
 {
-  "tag": "v1.0.24",
-  "publishedAt": "2026-12-13T04:38:54.425Z",
-  "notesUrl": "https://github.com/lomehong/atoll/releases/tag/v1.0.24",
+  "tag": "v1.0.25",
+  "publishedAt": "2026-12-13T06:58:29.274Z",
+  "notesUrl": "https://github.com/lomehong/atoll/releases/tag/v1.0.25",
   "installer": {
-    "url": "https://github.com/lomehong/atoll-releases/releases/download/v1.0.24/atoll-v1.0.24-windows-x64-setup.exe",
-    "size": 16936308,
-    "sha256": "b1229f3af7994d2561bee7c2656ed8b37cea72c9d26a766ffca3292e3adc114c"
+    "url": "https://github.com/lomehong/atoll-releases/releases/download/v1.0.25/atoll-v1.0.25-windows-x64-setup.exe",
+    "size": 16989158,
+    "sha256": "25be8ebc9a96e125c87e13d8ed15f21e32da9c8eb7bd2129c02b5c855a4a3134"
   }
 }
