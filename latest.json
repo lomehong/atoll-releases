@@ -1,10 +1,10 @@
 {
-  "tag": "v1.0.88",
-  "publishedAt": "2026-12-31T13:51:52.924Z",
-  "notesUrl": "https://github.com/lomehong/atoll/releases/tag/v1.0.88",
+  "tag": "v1.0.89",
+  "publishedAt": "2026-12-31T14:39:39.916Z",
+  "notesUrl": "https://github.com/lomehong/atoll/releases/tag/v1.0.89",
   "installer": {
-    "url": "https://github.com/lomehong/atoll-releases/releases/download/v1.0.88/atoll_1.0.88_x64-setup.exe",
-    "size": 23630932,
-    "sha256": "ac8fc6a0b35c3f3e636b00f9a83b1ead017a50794a3af6870fdbcc7a0ac354e1"
+    "url": "https://github.com/lomehong/atoll-releases/releases/download/v1.0.89/atoll_1.0.89_x64-setup.exe",
+    "size": 23646192,
+    "sha256": "9bf8d670426a44a4332519cd154eb3f71826710832873038e5f07c42cf4b1663"
   }
 }
